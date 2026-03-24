@@ -1,0 +1,6 @@
+name = input("Enter your name: ")
+print(f"Hello {name}\nWelcome to python")
+print("Welcome to the group name generator")
+colour = input("What's your favorite colour?\n")
+animal = input("What's your favorite animal?\n")
+print(f"your group name could be {colour} {animal}s")
