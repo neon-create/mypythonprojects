@@ -1,43 +1,40 @@
 print("Welcome to the ATM")
 def password_checker(password):
       
-      if len(password) > 8:
-        print (f"Access granted\n You have $10000 in your account ")
-      else:
-        print ("Wrong password \nPassword must be atleast 8 characters long")
+   if len(password) >= 8:
+      print (f"Access granted\n You have $10000 in your account ")
+   else:
+      print ("Wrong password \nPassword must be atleast 8 characters long")
+      quit()
 
-password_checker(input("Enter your password: "))
+password_checker(input("Enter your password(Password must be 8 characters long): "))
+
 
 action = ((input("What do you want to do today? \n withdraw \n transfer \n check balance \n")))
 
-def with_draw(withdraw):
-   if withdraw < 1000:
-      print(input("Enter your 4 digits password: "))
-      if len(password) == 4:
-         print("wrong password")
+if action == "withdraw":
+   if int(input("Enter amount you want to withdraw: $")) <= 10000:
+      if len(input("Enter your 4 digits pin: ")) == 4:
+         print("Withdrawal Successful")
+      else:
+         print("Incorrect Pin")
+   else:
+      print("Insufficient Balance")
+elif action == "transfer":
+   if int(input("Enter amount you want to transfer: $")) <= 10000:
+      print(input("Enter account details: "))
+      if len(input("Enter your 4 digits pin: ")) == 4:
+         print("Transfer successful")
+      else:
+         print("Incorrect pin")
+   else:
+      print("Insufficient Balance")
+elif action == "check balance":
+   if len(input("Enter your 4 digits pin: ")) == 4:
+      print("You have $10000 left in your account")
+   else:
+      print("Incorrect Password")
 
-
-
-
-
-   
-def trans_fer(transfer):
-   return
-def check_balance(checkBalance):
-   return
-   
-   
-  
-
-         
-   
-      
-#with_draw = (input("How much do you want to Withdraw $? "))
-transfer = (input("How much do you want to Transfer $? "))
-pass_word_transfer = (input("Enter your 4 digits password to transfer:"))
-pass_word_withdraw = (input("Enter your 4 digits password to withdraw:"))
-pass_word_balance = (input("Enter your 4 digits password to check balance:"))
-    
     
 
 
